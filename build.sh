@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Automatiza la preparación del proyecto en Render.
 
 # Detiene la construcción si falla un comando.
 set -o errexit

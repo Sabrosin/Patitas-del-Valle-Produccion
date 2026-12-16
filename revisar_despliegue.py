@@ -3,6 +3,8 @@ Revisa archivos y configuraciones habituales para desplegar Patitas del Valle.
 Uso desde la carpeta raíz del proyecto:
     python revisar_despliegue.py
 Genera revision_despliegue.csv.
+
+Auditoría previa de los requisitos de despliegue.
 """
 from pathlib import Path
 import csv

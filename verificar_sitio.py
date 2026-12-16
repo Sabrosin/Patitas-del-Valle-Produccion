@@ -3,6 +3,8 @@ Comprueba las respuestas HTTP de las rutas indicadas en el Cuaderno 11.
 Uso:
     python verificar_sitio.py https://TU-SERVICIO.onrender.com
 Genera verificacion_sitio.csv.
+
+Comprobación de las rutas del sitio publicado.
 """
 from pathlib import Path
 from urllib.request import Request, urlopen

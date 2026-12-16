@@ -1,3 +1,13 @@
-# Configura los saltos de linea de los archivos de despliegue.
+# ==============================================================================
+# CONFIGURACIÓN DE SALTOS DE LÍNEA PARA DESPLIEGUE (.gitattributes)
+# Evita errores en servidores Linux (como Render) cuando trabajas desde Windows,
+# forzando que los saltos de línea sean tipo Unix (LF) en lugar de Windows (CRLF).
+# ==============================================================================
+
+# Fuerza saltos de línea LF en todos los scripts de terminal (.sh, como build.sh)
+# Sin esto, Linux puede fallar al ejecutar el script con error "bad interpreter"
 *.sh text eol=lf
+
+# Fuerza saltos de línea LF en el archivo de dependencias de Python
+# Asegura que herramientas como pip lo lean sin caracteres ocultos (\r)
 requirements.txt text eol=lf
